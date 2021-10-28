@@ -15,8 +15,34 @@ function getData() {
 ```
 Door deze code te runnen heb ik alle antwoorden van de vraag: Wat is je oogkleur?, naar voren gehaald en opgeslagen in een variabele.
 
-Volgens ben ik bezig geweest met het schoonmaken van deze data, dit vond ik echt lastig en ben ik ook de hele dag mee bezig geweest maar alle
+Volgens ben ik bezig geweest met het schoonmaken van deze data, dit vond ik echt lastig en ben ik ook de hele dag mee bezig geweest maar het is uit eindelijk toch gelukt om een aantal "fouten" eruit te halen zodat ik een correcte dataset heb. 
 ```jsx
-
+let cleanedColor = datas.map(
+    (data) =>
+    data.charAt(0).toUpperCase() +
+    data
+    .substring(1)
+    .replace(/([A-Z])/g, " $1")
+    .trim()
+  )
 ````
+De code hierboven zorgt ervoor dat elk antwoorden met een hoofdletter begint en alle kleine letter weer achter het hoofdletter plakt. Vervolgens door .replace komt er een spatie voor elk 2e hoofdletter en worden streepjes verwijderd. Zodat er nette data overblijft. 
+
+***Resultaat:*** 
+```jsx
+[
+  'Bruin',       'Blauw',       'Groen',
+  'Bruin',       'Bruin',       'Groen',
+  'Bruin',       'Blauw',       'Bruin',
+  'Donkerbruin', 'Bruin',       'Blauw',
+  'Blauw',       'Blauw',       'Blauw',
+  'Grijs',       'Blauw',       'Blauw',
+  'Bruin',       'Blauw',       'Bruin',
+  'Blauw',       'Blauw',       'Bruin',
+  'Bruin',       'Groen Grijs', 'Groen Grijs',
+  'Bruin',       'Groen Blauw', 'Blauw',
+  'Blauw',       'Groen',       'Blauw',
+  'Blauw'
+]
+```
 
