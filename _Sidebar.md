@@ -12,6 +12,6 @@
 - [API's & Async](https://github.com/TristanVarewijck/functional-programming/wiki/API's-&-Async)
 - [Feedback sessions #1](https://github.com/TristanVarewijck/functional-programming/wiki/Feedback-sessions-%231)
 - [Feedback sessions #2](https://github.com/TristanVarewijck/functional-programming/wiki/Feedback-sessions-%232)
-- [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Linters-&-Formatters)
+- [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Assessment)
 
 ## Bronnen / bevindingen :book:
