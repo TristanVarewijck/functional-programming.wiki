@@ -1,20 +1,17 @@
-[Tristan's Wiki](https://github.com/TristanVarewijck/Block-Tech/wiki)
+[Tristan's Wiki](https://github.com/TristanVarewijck/functional-programming/wiki)
 
 ## WEEK 1 📆:
-- [Objects and Arrays](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
-- [The Document Object Model](https://github.com/TristanVarewijck/Block-Tech/wiki/The-Document-Object-Model)
-- [JavaScript and the Browser](https://github.com/TristanVarewijck/Block-Tech/wiki/JavaScript-and-the-Browser)
-- [Handling Events](https://github.com/TristanVarewijck/Block-Tech/wiki/Handling-Events)
-- [HTTP and Forms](https://github.com/TristanVarewijck/Block-Tech/wiki/HTTP-and-Forms)
-- [High-Order Functions](https://github.com/TristanVarewijck/Block-Tech/wiki/Higher-Order-Functions)
+- [Introduction, setting up Github](https://github.com/TristanVarewijck/functional-programming/wiki/Data-Structures:-Objects-and-Arrays)
+- [Recap: Block Tech & JavaScript Refresh](https://github.com/TristanVarewijck/functional-programming/wiki/The-Document-Object-Model)
+- [Functional Programming + Wiki/Readme](https://github.com/TristanVarewijck/functional-programming/wiki/JavaScript-and-the-Browser)
+- [Cleaning & Chaining livecoding](https://github.com/TristanVarewijck/functional-programming/wiki/Handling-Events)
+- [Terminal deep dive / Feedback](https://github.com/TristanVarewijck/functional-programming/wiki/HTTP-and-Forms)
 
 ## WEEK 2 📆:
-- [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/Template-engines)
-- [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
-- [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
-- [Linters & Formatters](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
+- [Recap Week 1 + Documentation](https://github.com/TristanVarewijck/functional-programming/wiki/Template-engines)
+- [API's & Async](https://github.com/TristanVarewijck/functional-programming/wiki/Git-Strategie---back-end-week-2)
+- [Feedback sessions #1](https://github.com/TristanVarewijck/functional-programming/wiki/The-world-of-development-tooling)
+- [Feedback sessions #2](https://github.com/TristanVarewijck/functional-programming/wiki/Linters-&-Formatters)
+- [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Linters-&-Formatters)
 
-## Research :book:
-- [Progressive Enhancement](https://github.com/TristanVarewijck/Block-Tech/wiki/Progressive-Enhancement-findings)
-- [Clean Code JavaScript concepts](https://github.com/TristanVarewijck/Block-Tech/wiki/Clean-Code-JavaScript-concepts)
-- [req & res](https://github.com/TristanVarewijck/Block-Tech/wiki/req-&-res)
+## Bronnen / bevindingen :book:
