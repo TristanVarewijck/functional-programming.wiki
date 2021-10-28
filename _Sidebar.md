@@ -1,7 +1,7 @@
 [Tristan's Wiki](https://github.com/TristanVarewijck/functional-programming/wiki)
 
 ## WEEK 1 📆:
-- [Introduction, setting up Github](https://github.com/TristanVarewijck/functional-programming/wiki/Introduction-setting-up-Github)
+- [Introduction, setting up Github](https://github.com/TristanVarewijck/functional-programming/wiki/Introduction,-setting-up-Github)
 - [Recap: Block Tech & JavaScript Refresh](https://github.com/TristanVarewijck/functional-programming/wiki/The-Document-Object-Model)
 - [Functional Programming + Wiki/Readme](https://github.com/TristanVarewijck/functional-programming/wiki/JavaScript-and-the-Browser)
 - [Cleaning & Chaining livecoding](https://github.com/TristanVarewijck/functional-programming/wiki/Handling-Events)
