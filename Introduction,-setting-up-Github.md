@@ -22,12 +22,14 @@ Ik ging daarna kijken welke onenigheden in de dataset stonden en die opgeschoond
 **Data laten zien**
 Om de data naar voren te halen heb ik 2 verschillende opties gebruikt de eerste met FETCH, later kwam ik erachter dat dit veel makkelijker kon doordat de data lokaal op je computer staan dus heb ik het gedaan door het simpelweg te "requiren". 
 
+### fetch
 ```jsx
 fetch("./data.json")
 .then(res => res.json())
 .then(data => console.log(data)
 ```
 
+### require
 ```jsx
 const data = require("../data.json");
 ```
