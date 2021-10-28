@@ -6,7 +6,7 @@ Ik heb besloten om in mijn project ook node te gebruiken omdat ik hier al enige 
 
 Ik ben begonnen met het naar voren halen van de data van een specifieke vraag die ik later wil opschonen. Dit heb ik als volgt gedaan: 
 
-```
+```jsx
 function getData() {
   //  all data
   let datas = data.map((data) => {
