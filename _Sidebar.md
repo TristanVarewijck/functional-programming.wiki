@@ -9,7 +9,7 @@
 
 ## WEEK 2 📆:
 - [Recap Week 1 + Documentation](https://github.com/TristanVarewijck/functional-programming/wiki/Recap-Week-1---Documentation)
-- [API's & Async](https://github.com/TristanVarewijck/functional-programming/wiki/Git-Strategie---back-end-week-2)
+- [API's & Async](https://github.com/TristanVarewijck/functional-programming/wiki/API's-&-Async)
 - [Feedback sessions #1](https://github.com/TristanVarewijck/functional-programming/wiki/The-world-of-development-tooling)
 - [Feedback sessions #2](https://github.com/TristanVarewijck/functional-programming/wiki/Linters-&-Formatters)
 - [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Linters-&-Formatters)
