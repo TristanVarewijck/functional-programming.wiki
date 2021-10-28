@@ -13,3 +13,10 @@ function getData() {
     return camelCase(data["Wat is je oogkleur?"]);
   }); 
 ```
+Door deze code te runnen heb ik alle antwoorden van de vraag: Wat is je oogkleur?, naar voren gehaald en opgeslagen in een variabele.
+
+Volgens ben ik bezig geweest met het schoonmaken van deze data, dit vond ik echt lastig en ben ik ook de hele dag mee bezig geweest maar alle
+```jsx
+
+````
+
