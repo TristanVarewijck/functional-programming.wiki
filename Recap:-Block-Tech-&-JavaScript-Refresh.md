@@ -26,7 +26,7 @@ let cleanedColor = datas.map(
     .trim()
   )
 ````
-De code hierboven zorgt ervoor dat elk antwoorden met een hoofdletter begint en alle kleine letter weer achter het hoofdletter plakt. Vervolgens door .replace komt er een spatie voor elk 2e hoofdletter en worden streepjes verwijderd. Zodat er nette data overblijft. 
+De code hierboven zorgt ervoor dat elk antwoord met een hoofdletter begint en alle kleine letter weer achter het hoofdletter plakt. Vervolgens door .replace komt er een spatie voor elk 2e hoofdletter en worden streepjes verwijderd. Zodat er nette data overblijft. 
 
 ***Resultaat:*** 
 ```jsx
