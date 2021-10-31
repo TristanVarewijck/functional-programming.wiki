@@ -2,7 +2,7 @@
 Op dag drie heb ik een grootte stap gezet in mijn code en begon het kwartje te vallen. 
 We hebben het hier vooral gehad over de README en de wiki. Ik heb mijn wiki en readme gecloned van een vorige project uit block-tech en aangepast naar dit onderwerp )) 
 
-Mijn readme heb ik voor nu gedeeld in: 
+Mijn readme heb ik ingedeeld in: 
 1. Description
 2. Table of Contents
 3. Install 
