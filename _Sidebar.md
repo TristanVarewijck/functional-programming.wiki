@@ -14,4 +14,8 @@
 - [Feedback sessions #2](https://github.com/TristanVarewijck/functional-programming/wiki/Feedback-sessions-%232)
 - [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Assessment)
 
+## WEEK 3 📆:
+- [research into svgs and d3 possibilities](https://github.com/TristanVarewijck/functional-programming/wiki/Recap-Week-1---Documentation)
+
+
 ## Bronnen / bevindingen :book:
