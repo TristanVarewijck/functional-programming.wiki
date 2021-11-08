@@ -15,7 +15,7 @@
 - [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Assessment)
 
 ## WEEK 3 📆:
-- [research into svgs and d3 possibilities](https://github.com/TristanVarewijck/functional-programming/wiki/Recap-Week-1---Documentation)
+- [Research into SVGs and d3.js possibilities](https://github.com/TristanVarewijck/functional-programming/wiki/Recap-Week-1---Documentation)
 
 
 ## Bronnen / bevindingen :book:
